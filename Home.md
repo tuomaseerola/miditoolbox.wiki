@@ -20,7 +20,7 @@ MIDI toolbox is free software; you can redistribute it and/or modify it under th
 
 ## Installation
 
-Unpack the MIDI Toolbox file package you have downloaded. This will create a directory called ´´miditoolbox´´. Secondly, a version of the Matlab program needs to be installed (see www.mathworks.com). Thirdly, the Toolbox needs to be defined in the Matlab path variable. Under the File menu, select Set Path. Under the Path menu, select Add to Path. Write here the name of the directory where this toolbox has been installed. Then click OK. Finally, under the File menu, select Save Path, and then Exit.
+Unpack the MIDI Toolbox file package you have downloaded. This will create a directory called `miditoolbox`. Secondly, a version of the Matlab program needs to be installed (see www.mathworks.com). Thirdly, the Toolbox needs to be defined in the Matlab path variable. Under the File menu, select Set Path. Under the Path menu, select Add to Path. Write here the name of the directory where this toolbox has been installed. Then click OK. Finally, under the File menu, select Save Path, and then Exit.
 
 ## Compatibility
 
